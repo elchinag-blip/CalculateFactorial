@@ -1,0 +1,15 @@
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\CalcFactorial.exe
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\CalcFactorial.deps.json
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\CalcFactorial.runtimeconfig.json
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\CalcFactorial.dll
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\CalcFactorial.pdb
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\CalcFactorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\CalcFactorial.AssemblyInfoInputs.cache
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\CalcFactorial.AssemblyInfo.cs
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\CalcFactorial.csproj.CoreCompileInputs.cache
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\CalcFactorial.sourcelink.json
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\CalcFactorial.dll
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\refint\CalcFactorial.dll
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\CalcFactorial.pdb
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\CalcFactorial.genruntimeconfig.cache
+C:\Users\MSİ KATANA\Desktop\Csharp\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ref\CalcFactorial.dll
